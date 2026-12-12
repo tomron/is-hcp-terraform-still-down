@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>Is HCP Terraform still down?</title>
+  <style>
+    :root { font-family: system-ui, sans-serif; color: #251f21; background: #fff; }
+    body { margin: 0; }
+    main { box-sizing: border-box; display: grid; min-height: 100vh; min-height: 100svh; place-content: center; justify-items: center; padding: 24px; text-align: center; }
+    #answer:not(:empty) { margin: 0 0 10px; font-size: clamp(5.75rem, 12vw, 8.25rem); font-weight: 720; line-height: .98; letter-spacing: -.075em; }
+    #answer[data-state="yes"] { color: #ad2635; }
+    #answer[data-state="no"] { color: #286353; }
+    a { display: inline-flex; align-items: center; box-sizing: border-box; min-height: 44px; padding: 0 6px; color: #585254; font-size: 1rem; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .22em; }
+    a:hover { color: #251f21; }
+    a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; border-radius: 4px; }
+  </style>
+  <script src="status.js" defer></script>
+</head>
+<body>
+  <main aria-label="Is HCP Terraform still down?">
+    <output id="answer" aria-live="polite" aria-atomic="true"></output>
+    <a href="https://status.hashicorp.com/" rel="noreferrer">HashiCorp status page</a>
+  </main>
+</body>
+</html>
